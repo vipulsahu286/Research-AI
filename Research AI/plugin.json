@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vipul Sahu"
+  },
+  "description": "Institutional-grade research, diligence, and company profle agent.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/gpt-icon.jpg",
+        "defaultPrompt": [],
+        "developerName": "Vipul Sahu",
+        "displayName": "Research AI",
+        "logo": "./assets/gpt-icon.jpg",
+        "longDescription": "Institutional-grade research, diligence, and company profle agent.",
+        "shortDescription": "Corporate Intelligence Agent"
+      }
+    }
+  },
+  "name": "gpt-b59ffa4dd4b8c87936bf9119b0270764",
+  "version": "0.6.0"
+}
